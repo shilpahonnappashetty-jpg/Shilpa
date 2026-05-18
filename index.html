@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Flow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="panel header-panel">
+      <div>
+        <p class="eyebrow">JavaScript Task Planner</p>
+        <h1>Focus Flow</h1>
+        <p class="intro">Plan today, track progress, and keep your task list tidy.</p>
+      </div>
+      <div class="score-card" aria-label="Task progress">
+        <span id="completed-count">0</span>
+        <small>completed</small>
+      </div>
+    </section>
+
+    <section class="panel">
+      <form id="task-form" class="task-form">
+        <label for="task-input">New task</label>
+        <div class="form-row">
+          <input id="task-input" type="text" placeholder="Example: Finish JavaScript project" maxlength="80" required>
+          <select id="priority-input" aria-label="Priority">
+            <option value="High">High</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="Low">Low</option>
+          </select>
+          <button type="submit">Add</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel toolbar" aria-label="Task filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="open">Open</button>
+      <button class="filter" data-filter="done">Done</button>
+      <button id="clear-done" class="ghost-button" type="button">Clear Done</button>
+    </section>
+
+    <section class="panel list-panel">
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <p id="empty-state" class="empty-state">No tasks yet. Add one to start your flow.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

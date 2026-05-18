@@ -1,0 +1,14 @@
+Focus Flow
+Completed: 1
+
+Tasks:
+1. Prepare GitHub README    Priority: High      Status: Open
+2. Practice DOM events      Priority: Medium    Status: Open
+3. Review CSS layout        Priority: Low       Status: Done
+
+Available actions:
+- Add a new task
+- Mark a task complete
+- Filter All, Open, or Done tasks
+- Delete tasks
+- Clear completed tasks
